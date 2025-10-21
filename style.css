@@ -1,0 +1,109 @@
+.tarolo{
+    width: 80%;
+    max-width: 700px;
+    margin: auto;
+    background-color: rgb(71, 69, 69);
+}
+body{
+    background: url(kepek/hatterem3.jpg);
+}
+.abckep{
+    float: left;
+    margin-right: 15px;
+    width: 350px;
+    height: 300px;
+    max-width: 100%;
+    border:2px dotted rgb(121, 121, 121);
+    padding: 5px;
+}
+h1{
+    border-bottom: 4px dotted whitesmoke;
+}
+p{
+    padding-top: 5px;
+    padding-right: 10px;
+    text-align: justify;
+    color: aliceblue;
+    
+}
+.fejlec{
+    color: aliceblue;
+    padding: 5px;
+}
+.irogep{
+    float: right;
+    border: 2px dotted rgb(114, 114, 114);
+    padding: 5px;
+    
+}
+.merge{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+h2{
+    padding: 2px;
+    margin: 2px;
+    color: aliceblue;
+    padding-bottom: 5px;
+}
+.newtext{
+    margin: 0px;
+    text-align: justify;
+    color: aliceblue;
+}
+.mellkep{
+    float: left;
+    max-width: 90%;
+    padding: 10px;
+    border: 2px dotted gray;
+    margin: 5px;
+    margin-bottom: 20px;
+}
+.mellkepdiv{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+
+}
+.ptext{
+    margin: 15px;
+    text-align: justify;
+    color: aliceblue;
+}
+.menu{
+    display: grid;
+    grid-template-columns: 150px 150px 400px;
+    background-color: aquamarine;
+    border: 2px solid beige;
+}
+.newh2{
+    padding: 5px;
+    margin: 5px;
+    padding-left: 20px;
+}
+.newh22{
+    padding: 5px;
+    margin: 5px;
+    padding-left: 20px;
+    padding-right: 10px;
+}
+.masodtext{
+    border: 2px solid beige;
+}
+.griddy{
+    display: grid;
+    grid-template-columns: 1fr;
+    
+}
+.gritty{
+    width: 300px;
+    
+    align-self: center;
+}
+@media screen and (max-width: 600px) {
+  .menu {
+    grid-template-columns: 1fr;
+  }
+  .tarolo{
+    width: 100%;
+  }
+}
